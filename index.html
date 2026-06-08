@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Ludoteca Central</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header class="hero hero-inicio text-white text-center" style="--hero-img: url('img/estrategia.jpg');" id="inicio">
+    <div class="container py-5">
+      <p class="etiqueta-hero mb-3">Ludoteca Central</p>
+      <h1 class="display-5 fw-bold">Ludoteca Central</h1>
+      <p class="lead mx-auto">Tienda online de juegos de mesa para compartir, competir y disfrutar.</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark menu-principal sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Ludoteca Central</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPrincipal" aria-controls="navbarPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+<li class="nav-item"><a class="nav-link " href="catalogo.html">Catálogo</a></li>
+<li class="nav-item"><a class="nav-link " href="login.html">Login</a></li>
+<li class="nav-item"><a class="nav-link " href="registro.html">Registro</a></li>
+<li class="nav-item"><a class="nav-link " href="perfil.html">Perfil</a></li>
+<li class="nav-item"><a class="nav-link " href="carrito.html">Carrito</a></li>
+<li class="nav-item"><a class="nav-link " href="compras.html">Compras</a></li>
+<li class="nav-item"><a class="nav-link " href="admin.html">Admin</a></li>
+          <li class="nav-item"><button id="btnTema" class="btn btn-outline-light btn-sm ms-lg-3 mt-2 mt-lg-0" type="button">Modo contraste</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="container py-5 text-center">
+      <h2 class="titulo-seccion">Desarrollando nuestro primer FrontEnd</h2>
+      <p class="texto-intro mx-auto">Esta versión corresponde a la Semana 3 y mantiene el proyecto trabajado en las semanas 1 y 2. Se mejora la aplicación con login, registro, recuperación de contraseña, perfil, catálogo, carrito, historial de compras y panel de administrador.</p>
+      <div id="mensajeSesion" class="alert alert-info mt-4" role="alert">Ingresa o regístrate para probar los flujos simulados de cliente y administrador.</div>
+    </section>
+    <section id="categorias" class="container pb-5">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card categoria-card h-100 border-0 shadow-sm">
+            <img src="img/estrategia.jpg" class="card-img-top" alt="Imagen representativa de juegos de Estrategia">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title">Estrategia</h3>
+              <p class="card-text flex-grow-1">Piensa, planifica y domina el tablero.</p>
+              <a class="btn btn-primary w-100" href="estrategia.html">Ver categoría</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card categoria-card h-100 border-0 shadow-sm">
+            <img src="img/familiares.jpg" class="card-img-top" alt="Imagen representativa de juegos de Familiares">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title">Familiares</h3>
+              <p class="card-text flex-grow-1">Diversión para todas las edades.</p>
+              <a class="btn btn-primary w-100" href="familiares.html">Ver categoría</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card categoria-card h-100 border-0 shadow-sm">
+            <img src="img/cartas.jpg" class="card-img-top" alt="Imagen representativa de juegos de Cartas">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title">Cartas</h3>
+              <p class="card-text flex-grow-1">Partidas rápidas, dinámicas y fáciles de transportar.</p>
+              <a class="btn btn-primary w-100" href="cartas.html">Ver categoría</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card categoria-card h-100 border-0 shadow-sm">
+            <img src="img/fiesta.jpg" class="card-img-top" alt="Imagen representativa de juegos de Fiesta">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title">Fiesta</h3>
+              <p class="card-text flex-grow-1">Risas y desafíos para jugar en grupo.</p>
+              <a class="btn btn-primary w-100" href="fiesta.html">Ver categoría</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="container pb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-6">
+          <h2 class="titulo-seccion">Flujo FrontEnd implementado</h2>
+          <p>La aplicación simula el comportamiento de una tienda real sin backend. Los usuarios, sesiones, carrito e historial se guardan en el navegador usando localStorage y sessionStorage.</p>
+          <ul class="lista-check">
+            <li>Rol cliente: compra simulada, carrito, perfil e historial.</li>
+            <li>Rol administrador: visualización de usuarios, inventario y ventas simuladas.</li>
+            <li>Formularios con validaciones y mensajes dinámicos mediante DOM.</li>
+            <li>Diseño responsive con Bootstrap en celular, tablet y computador.</li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="card border-0 shadow-lg formulario-card">
+            <div class="card-body p-4">
+              <h3 class="h5">Usuarios de prueba</h3>
+              <p class="mb-1"><strong>Admin:</strong> admin@ludoteca.cl / Admin123*</p>
+              <p class="mb-3"><strong>Cliente:</strong> cliente@ludoteca.cl / Cliente123*</p>
+              <a class="btn btn-primary" href="login.html">Probar login</a>
+              <a class="btn btn-outline-primary" href="catalogo.html">Ver catálogo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-sitio py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1">© 2026 Ludoteca Central — Proyecto académico DSY2202</p>
+      <p class="mb-0 small">Proyecto FrontEnd desarrollado con HTML5, CSS3, Bootstrap 5, JavaScript, DOM, localStorage y sessionStorage.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
